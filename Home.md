@@ -14,7 +14,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 ## Inhoudsopgave
 
 ### IronPython
-- Document Properties (Nog te schrijven)
+- [Document Properties](https://github.com/cs-splva/Reference/wiki/IP-Document-Properties)
 
 ### Javascript
 - Document Properties (Nog te schrijven)
