@@ -10,3 +10,11 @@ Ook is dit een referentie voor zelf ontwikkelde functies om bepaalde acties in d
 Meer inspiratie is te vinden in de volgende bronnen:
 - [https://www.sf-ref.com/](https://www.sf-ref.com/)
 - [https://community.tibco.com/wiki/ironpython-scripting-tibco-spotfire](https://community.tibco.com/wiki/ironpython-scripting-tibco-spotfire)
+
+## Inhoudsopgave
+
+### IronPython
+- Document Properties
+  - Test
+
+### Javascript
