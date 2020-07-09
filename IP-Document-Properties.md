@@ -1,4 +1,6 @@
 # Document Properties met IronPython
+_Auteur: David van Dorsten_\
+_Datum: 9/7/2020_
 
 ### Concept:
 Met IronPython kunnen Spotfire Document Properties opgehaald worden om iets mee te doen in Python, of gevuld worden met een resultaat uit Python
