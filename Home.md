@@ -14,6 +14,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 ## Inhoudsopgave
 
 ### IronPython
+- Filtering Schemes
 - [Document Properties](https://github.com/cs-splva/Reference/wiki/IP-Document-Properties)
 
 ### Javascript
