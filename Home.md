@@ -14,11 +14,11 @@ Meer inspiratie is te vinden in de volgende bronnen:
 ## Inhoudsopgave
 
 ### IronPython
-- Filtering Schemes
 - [Document Properties](https://github.com/cs-splva/Reference/wiki/IP-Document-Properties)
 
 ### Javascript
 - Document Properties (Nog te schrijven)
 
 ### Algemene Concepten
+- Filtering Schemes (Nog te schrijven)
 - IronPython script starten bij openen dashboard (Nog te schrijven)
