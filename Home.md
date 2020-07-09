@@ -14,7 +14,10 @@ Meer inspiratie is te vinden in de volgende bronnen:
 ## Inhoudsopgave
 
 ### IronPython
-- Document Properties
- - Test
+- Document Properties (Nog te schrijven)
 
 ### Javascript
+- Document Properties (Nog te schrijven)
+
+### Algemene Concepten
+- IronPython script starten bij openen dashboard (Nog te schrijven)
