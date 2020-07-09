@@ -15,6 +15,6 @@ Meer inspiratie is te vinden in de volgende bronnen:
 
 ### IronPython
 - Document Properties
-  - Test
+ - Test
 
 ### Javascript
