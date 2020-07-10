@@ -32,9 +32,11 @@ Meer inspiratie is te vinden in de volgende bronnen:
 - Document Properties (Nog te schrijven)
 - Classes Toevoegen/Verwijderen
 
+### Data Functions (R)
+- Huidige Marking naar Document Property
+
 ### Uitgebreide Concepten & Ideeën
 - Tekst Area veranderen via Document Property (Nog te schrijven)
-- Huidige Marking naar Document Property (Nog te schrijven)
 - Trigger Markings op volgorde (Nog te schrijven)
 - Filtering Schemes (Nog te schrijven)
 - IronPython script starten bij openen dashboard (Nog te schrijven)
