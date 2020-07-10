@@ -24,6 +24,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 - Zoom
   - Zoom Sliders resetten
   - Zoom naar specifieke range
+- Filterings (Nog te schrijven)
 
 ### Javascript
 - Document Properties (Nog te schrijven)
@@ -32,6 +33,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 ### Algemene Concepten
 - Tekst Area veranderen via Document Property (Nog te schrijven)
 - Huidige Marking naar Document Property (Nog te schrijven)
+- Trigger Markings op volgorde (Nog te schrijven)
 - Filtering Schemes (Nog te schrijven)
 - IronPython script starten bij openen dashboard (Nog te schrijven)
 - Trendlijn (Nog te schrijven)
