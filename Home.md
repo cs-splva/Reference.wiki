@@ -33,7 +33,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 - Classes Toevoegen/Verwijderen
 
 ### Data Functions (R)
-- Huidige Marking naar Document Property
+- [Huidige Marking naar Document Property](https://github.com/cs-splva/Reference/wiki/DF-Huidige-Marking-naar-Document-Property)
 
 ### Uitgebreide Concepten & Ideeën
 - Tekst Area veranderen via Document Property (Nog te schrijven)
