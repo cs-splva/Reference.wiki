@@ -1,4 +1,3 @@
-# Document Properties met IronPython
 _Auteur: David van Dorsten_\
 _Datum: 9/7/2020_
 
