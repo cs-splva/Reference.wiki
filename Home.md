@@ -13,12 +13,26 @@ Meer inspiratie is te vinden in de volgende bronnen:
 
 ## Inhoudsopgave
 
+### Demo Library
+- Verzameling van alle Dashboard demo's (Nog te schrijven)
+
 ### IronPython
 - [Document Properties](https://github.com/cs-splva/Reference/wiki/IP-Document-Properties)
+- Tabellen (Nog te schrijven)
+- Markings (Nog te schrijven)
+- Bookmarks (Nog te schrijven)
+- Zoom
+  - Zoom Sliders resetten
+  - Zoom naar specifieke range
 
 ### Javascript
 - Document Properties (Nog te schrijven)
+- Classes Toevoegen/Verwijderen
 
 ### Algemene Concepten
+- Tekst Area veranderen via Document Property (Nog te schrijven)
+- Huidige Marking naar Document Property (Nog te schrijven)
 - Filtering Schemes (Nog te schrijven)
 - IronPython script starten bij openen dashboard (Nog te schrijven)
+- Trendlijn (Nog te schrijven)
+- Popups (Nog te schrijven)
