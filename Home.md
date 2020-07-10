@@ -25,12 +25,14 @@ Meer inspiratie is te vinden in de volgende bronnen:
   - Zoom Sliders resetten
   - Zoom naar specifieke range
 - Filterings (Nog te schrijven)
+- HTML Content Text Area
+  - Verversen van Text Area
 
 ### Javascript
 - Document Properties (Nog te schrijven)
 - Classes Toevoegen/Verwijderen
 
-### Algemene Concepten
+### Uitgebreide Concepten & Ideeën
 - Tekst Area veranderen via Document Property (Nog te schrijven)
 - Huidige Marking naar Document Property (Nog te schrijven)
 - Trigger Markings op volgorde (Nog te schrijven)
