@@ -26,7 +26,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
   - Zoom naar specifieke range
 - Filterings (Nog te schrijven)
 - [HTML Content Text Area](https://github.com/cs-splva/Reference/wiki/IP-HTML-Text-Area)
-  - Verversen van Text Area
+  - [Verversen van Text Area](https://github.com/cs-splva/Reference/wiki/IP-HTML-Text-Area-verversen)
 
 ### Javascript
 - Document Properties (Nog te schrijven)
