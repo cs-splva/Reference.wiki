@@ -3,7 +3,7 @@ Welcome to the Reference wiki!
 In deze wiki zijn een aantal concepten met code voorbeelden verzameld om dashboards gebruiksvriendelijk en interactiever te maken.
 
 We verzamelen code voorbeelden van IronPython, Javascript en meer wat wij gebruiken in Spotfire Dashboards.
-Waar nodig bevatten paginas ook links naar voorbeeld dashboards.
+Waar nodig bevatten paginas ook links naar [voorbeeld dashboards](https://github.com/cs-splva/Reference/wiki#demo-library).
 
 Ook is dit een referentie voor zelf ontwikkelde functies om bepaalde acties in dashboards makkelijker te maken.
 
