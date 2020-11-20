@@ -68,7 +68,7 @@ def clickCheckboxes(filterPanel, filterTable, checkboxes, selections, uncheck):
 
 
 ### Volledige code:
-**download** wordt als document property gebruikt om verschillende filtering te triggeren.
+**download** wordt als document property gebruikt om de verschillende filterings te triggeren.
 
 ```python
 from Spotfire.Dxp.Application.Visuals import *
