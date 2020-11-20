@@ -38,7 +38,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 ### Uitgebreide Concepten & Ideeën
 - Tekst Area veranderen via Document Property (Nog te schrijven)
 - Trigger Markings op volgorde (Nog te schrijven)
-- Filtering Schemes (Nog te schrijven)
+- [Filtering Schemes](https://github.com/cs-splva/Reference/wiki/Change-Filter-Panels-through-IronPython)
 - IronPython script starten bij openen dashboard (Nog te schrijven)
 - Trendlijn (Nog te schrijven)
 - Popups (Nog te schrijven)
