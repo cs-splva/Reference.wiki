@@ -24,7 +24,7 @@ Meer inspiratie is te vinden in de volgende bronnen:
 - Zoom
   - Zoom Sliders resetten
   - Zoom naar specifieke range
-- [Filtering Schemes](https://github.com/cs-splva/Reference/wiki/Change-Filtering-Scheme-through-IronPython)
+- [Filtering Schemes](https://github.com/cs-splva/Reference/wiki/Change-Filter-Panels-through-IronPython)
 - [HTML Content Text Area](https://github.com/cs-splva/Reference/wiki/IP-HTML-Text-Area)
   - [Verversen van Text Area](https://github.com/cs-splva/Reference/wiki/IP-HTML-Text-Area-verversen)
 
