@@ -77,7 +77,8 @@ from Spotfire.Dxp.Application.Filters import *
 '''
 Auteur: Thijs Daniels
 
-This script allows the user to pre-define a set of filter selections for a filtering scheme that are triggered based upon a document property.
+This script allows the user to pre-define a set of filter selections for a filtering scheme that are triggered 
+based upon a document property.
 
 It can be used to minimize the number of filtering schemes 
 while displaying tables with different filtering properties.
