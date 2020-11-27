@@ -42,3 +42,4 @@ Meer inspiratie is te vinden in de volgende bronnen:
 - IronPython script starten bij openen dashboard (Nog te schrijven)
 - Trendlijn (Nog te schrijven)
 - Popups (Nog te schrijven)
+- Change Visualization Types (Nog te schrijven)
